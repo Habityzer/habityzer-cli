@@ -39,6 +39,6 @@
   },
   "homepage": "https://github.com/Habityzer/habityzer-cli#readme",
   "dependencies": {
-    "dotenv": "^16.0.0"
+    "dotenv": "^17.0.0"
   }
 }
